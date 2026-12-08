@@ -3,7 +3,7 @@ import json
 import urllib.request
 
 WEBHOOK_URL = os.environ["DISCORD_WEBHOOK_URL"]
-TEXT = "@everyone Напоминание: мы играем потасовку только 3 этап.Сбор в 20:30, начало в 20:40
+TEXT = "@everyone Пора пополнить запасы гильз — ждем всех желающих в Дискорде в 20:00, не опаздывайте!"
 
 HEADERS = {
     "Content-Type": "application/json",
